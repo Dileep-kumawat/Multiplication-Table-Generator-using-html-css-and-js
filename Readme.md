@@ -7,7 +7,7 @@ Built with **HTML**, **CSS**, and **JavaScript**, this project is perfect for le
 
 ## 🚀 Live Demo
 
-🔗 **[View Project Live]()**  
+🔗 **[View Project Live](https://dileep-kumawat.github.io/Multiplication-Table-Generator-using-html-css-and-js/)**  
 
 ---
 
@@ -56,7 +56,7 @@ To run this project locally:
 
 ```bash
 # Clone the repository
-git clone 
+git clone https://github.com/Dileep-kumawat/Multiplication-Table-Generator-using-html-css-and-js.git
 
 # Navigate into the project folder
 cd multiplication-table-generator
